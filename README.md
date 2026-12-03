@@ -179,7 +179,6 @@
 | 2026 | ICML | ZoneMaestro | [Orchestrating Spatial Semantics via a Zone-Graph Paradigm for Intricate Indoor Scene Generation](https://arxiv.org/abs/2605.02537) |  |  |
 | 2024 | arXiv | CityCraft | [CityCraft: A Real Crafter for 3D City Generation](https://arxiv.org/abs/2406.04983) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=djFatNerd/CityCraft)](https://github.com/djFatNerd/CityCraft) |
 | 2024 | arXiv | CityX | [CityX: Controllable Procedural Content Generation for Unbounded 3D Cities](https://arxiv.org/abs/2407.17572) | [Project](https://cityx-lab.github.io/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=cityx-lab/CityX-Lab)](https://github.com/cityx-lab/CityX-Lab) |
-| 2024 | arXiv | GraphCanvas3D | [Graph Canvas for Controllable 3D Scene Generation](https://arxiv.org/abs/2412.00091) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=ILGLJ/Graph-Canvas)](https://github.com/ILGLJ/Graph-Canvas) |
 | 2024 | arXiv | UrbanWorld | [UrbanWorld: An Urban World Model for 3D City Generation](https://arxiv.org/abs/2407.11965) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Urban-World/UrbanWorld)](https://github.com/Urban-World/UrbanWorld) |
 | 2025 | arXiv | Cube | [Cube: A Roblox View of 3D Intelligence](https://arxiv.org/abs/2503.15475) | [Project](https://about.roblox.com/newsroom/2025/03/introducing-roblox-cube) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Roblox/cube)](https://github.com/Roblox/cube) |
 | 2025 | arXiv |  | [Agentic 3D Scene Generation with Spatially Contextualized VLMs](https://arxiv.org/abs/2505.20129) | [Project](https://spatctxvlm.github.io/project_page/) |  |
@@ -207,6 +206,7 @@
 | 2026 | IROS | HomeWorld | [HomeWorld: A Unified Floorplan-to-Furnished Framework for Generating Controllable, Densely Interactive Whole-Home Scenes](https://arxiv.org/abs/2606.06390) | [Project](https://kairos-homeworld.github.io/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Kairos-HomeWorld/HomeWorld)](https://github.com/Kairos-HomeWorld/HomeWorld) |
 <!-- | 2024 | arXiv |  | [Open-Universe Indoor Scene Generation using LLM Program Synthesis and Uncurated Object Databases](https://arxiv.org/abs/2403.09675) |  |  | -->
 <!-- | 2024 | arXiv | LLplace | [LLplace: The 3D Indoor Scene Layout Generation and Editing via Large Language Model](https://arxiv.org/abs/2406.03866) |  |  | -->
+<!-- | 2024 | arXiv | GraphCanvas3D | [Graph Canvas for Controllable 3D Scene Generation](https://arxiv.org/abs/2412.00091) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=ILGLJ/Graph-Canvas)](https://github.com/ILGLJ/Graph-Canvas) | -->
 <!-- | 2025 | arXiv | WorldCraft | [WorldCraft: Photo-Realistic 3D World Creation and Customization via LLM Agents](https://arxiv.org/abs/2502.15601) |  |  | -->
 <!-- | 2025 | arXiv | RoomCraft | [RoomCraft: Controllable and Complete 3D Indoor Scene Generation](https://arxiv.org/abs/2506.22291) |  |  | -->
 <!-- | 2025 | arXiv | HOLODECK 2.0 | [HOLODECK 2.0: Vision-Language-Guided 3D World Generation with Editing](https://arxiv.org/abs/2508.05899) |  |  | -->
@@ -675,8 +675,8 @@
 | 2025 | NeurIPS | Styl3R | [Styl3R: Instant 3D Stylized Reconstruction for Arbitrary Scenes and Styles](https://arxiv.org/abs/2505.21060) | [Project](https://nickisdope.github.io/Styl3R/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=WU-CVGL/Styl3R)](https://github.com/WU-CVGL/Styl3R) |
 | 2026 | CVPR | Catalyst4D | [Catalyst4D: High-Fidelity 3D-to-4D Scene Editing via Dynamic Propagation](https://arxiv.org/abs/2603.12766) | [Project](https://junliao2025.github.io/Catalyst4D-ProjectPage/) |  |
 | 2026 | CVPR | Edit-As-Act | [Edit-As-Act: Goal-Regressive Planning for Open-Vocabulary 3D Indoor Scene Editing](https://arxiv.org/abs/2603.17583) | [Project](https://seongraenoh.github.io/edit-as-act/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=SeongRaeNoh/Edit-As-Act)](https://github.com/SeongRaeNoh/Edit-As-Act) |
-| 2026 | arXiv | SPHERE | [SPHERE: Adaptive VR Indoor Scene Generation via LLM-Enhanced Spatial Preference Learning and Human-in-the-Loop RL](https://arxiv.org/abs/2610.02023) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=hyeonmin11/SPHERE)](https://github.com/hyeonmin11/SPHERE) |
 <!-- | 2025 | CVPR | RoomPainter | [RoomPainter: View-Integrated Diffusion for Consistent Indoor Scene Texturing](https://arxiv.org/abs/2412.16778) |  |  | -->
+<!-- | 2026 | arXiv | SPHERE | [SPHERE: Adaptive VR Indoor Scene Generation via LLM-Enhanced Spatial Preference Learning and Human-in-the-Loop RL](https://arxiv.org/abs/2610.02023) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=hyeonmin11/SPHERE)](https://github.com/hyeonmin11/SPHERE) | -->
 
 #### Human-Scene Interaction
 
