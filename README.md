@@ -209,15 +209,14 @@
 | 2026 | arXiv | Scene-Designer | [Scene-Designer: Learning Design Intelligence for Agentic 3D Scene Generation](https://arxiv.org/abs/2610.23121) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=ZJU-OmniAI/Scene-Designer)](https://github.com/ZJU-OmniAI/Scene-Designer) |
 | 2026 | arXiv | InfiniDream | [InfiniDream: Open-Ended Photorealistic 3D Worlds Through Procedural Generation](https://arxiv.org/abs/2610.26853) | [Project](https://yichuanh.github.io/infinidream-page/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=yichuanH/InfiniDream)](https://github.com/yichuanH/InfiniDream) |
 | 2026 | arXiv | PreferenceScene | [PreferenceScene: Personalized Indoor Scene Synthesis from Feedback](https://arxiv.org/abs/2611.32099) | [Project](https://seongraenoh.github.io/preferencescene/) |  |
+| 2025 | arXiv | HOLODECK 2.0 | [HOLODECK 2.0: Vision-Language-Guided 3D World Generation with Editing](https://arxiv.org/abs/2508.05899) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=bzx20/Holodeck2.0)](https://github.com/bzx20/Holodeck2.0) |
 <!-- | 2024 | arXiv |  | [Open-Universe Indoor Scene Generation using LLM Program Synthesis and Uncurated Object Databases](https://arxiv.org/abs/2403.09675) |  |  | -->
 <!-- | 2024 | arXiv | LLplace | [LLplace: The 3D Indoor Scene Layout Generation and Editing via Large Language Model](https://arxiv.org/abs/2406.03866) |  |  | -->
 <!-- | 2024 | arXiv | GraphCanvas3D | [Graph Canvas for Controllable 3D Scene Generation](https://arxiv.org/abs/2412.00091) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=ILGLJ/Graph-Canvas)](https://github.com/ILGLJ/Graph-Canvas) | -->
 <!-- | 2025 | arXiv | WorldCraft | [WorldCraft: Photo-Realistic 3D World Creation and Customization via LLM Agents](https://arxiv.org/abs/2502.15601) |  |  | -->
 <!-- | 2025 | arXiv | RoomCraft | [RoomCraft: Controllable and Complete 3D Indoor Scene Generation](https://arxiv.org/abs/2506.22291) |  |  | -->
-<!-- | 2025 | arXiv | HOLODECK 2.0 | [HOLODECK 2.0: Vision-Language-Guided 3D World Generation with Editing](https://arxiv.org/abs/2508.05899) |  |  | -->
 <!-- | 2025 | Nature Computational Science |  | [Urban planning in the era of large language models](https://www.nature.com/articles/s43588-025-00846-1) |  |  | -->
 <!-- | 2025 | UIST | EchoLadder | [EchoLadder: Progressive AI-Assisted Design of Immersive VR Scenes](https://arxiv.org/abs/2508.02173) |  |  | -->
-<!-- | 2026 | arXiv | SPG-Layout | [Text-Driven 3D Indoor Scene Synthesis in Non-Manhattan Environments](https://arxiv.org/abs/2607.02407) |  |  | -->
 <!-- | 2026 | arXiv | PlanCraft | [PlanCraft: Sketch, Refine, and Furnish for Architect-Inspired Progressive 3D Residential Scene Generation](https://arxiv.org/abs/2607.23491) |  |  | -->
 <!-- | 2026 | arXiv |  | [Aggregating LLM-Based Weak Verifiers for Spatial Layout Generation](https://arxiv.org/abs/2606.05268) |  |  | -->
 <!-- | 2026 | arXiv |  | [Beyond Placement and Articulation: Usage-Driven Code Scenes for Embodied Interaction](https://arxiv.org/abs/2608.18840) |  |  | -->
@@ -225,6 +224,7 @@
 <!-- | 2026 | arXiv | FuncRoom-Agent | [FuncRoom-Agent: Sequential Feed-Forward 3D Functional Indoor Scene Generation](https://arxiv.org/abs/2608.29519) |  |  | -->
 <!-- | 2026 | arXiv | EnvDreamer | [EnvDreamer: Large-Scale Multimodal-to-Environment Generation for Embodied AI](https://arxiv.org/abs/2610.04301) |  |  | -->
 <!-- | 2026 | arXiv | ThinkBLOX | [ThinkBLOX: 3D Indoor Scene Generation with Progressive Reasoning](https://arxiv.org/abs/2607.13539) |  |  | -->
+<!-- | 2026 | arXiv | SPG-Layout | [Text-Driven 3D Indoor Scene Synthesis in Non-Manhattan Environments](https://arxiv.org/abs/2607.02407) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=mengxh20/SPG_Layout)](https://github.com/mengxh20/SPG_Layout) | -->
 
 ### Neural-3D Generation
 
@@ -261,12 +261,12 @@
 | 2026 | ICML | Pair2Scene | [Pair2Scene: Learning Local Object Relations for Procedural Scene Generation](https://arxiv.org/abs/2604.11808) | [Project](https://rxjfighting.github.io/Pair2Scene-Page/) |  |
 | 2026 | arXiv | iARCS | [iARCS: Iterative Agentic RL for Controllable 3D Scene Generation](https://arxiv.org/abs/2608.06161) | [Project](https://saugat2002.github.io/iarcs/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=thenaivekid/iARCS)](https://github.com/thenaivekid/iARCS) |
 <!-- | 2024 | MM | RelScene | [RelScene: A Benchmark and baseline for Spatial Relations in text-driven 3D Scene Generation](https://openreview.net/forum?id=GIw7pmMPPX) |  |  | -->
-<!-- | 2026 | arXiv | SDesc3D | [SDesc3D: Towards Layout-Aware 3D Indoor Scene Generation from Short Descriptions](https://arxiv.org/abs/2604.01972) |  |  | -->
 <!-- | 2026 | arXiv | VoxScene | [VoxScene: Anchor-Conditioned Voxel Diffusion for Indoor Scene Arrangement](https://arxiv.org/abs/2605.17102) |  |  | -->
 <!-- | 2026 | arXiv | 3D-ARD+ | [Autoregressive Diffusion for Compositional Text-to-Scene Generation](https://arxiv.org/abs/2604.16552) |  |  | -->
 <!-- | 2026 | arXiv | Align3D | [Align3D: Image-Structure Co-Aligned 3D Scene Generation with Observability-Aware Fidelity-Preserving Guidance](https://arxiv.org/abs/2611.08861) |  |  | -->
 <!-- | 2026 | arXiv | ReflectScene | [ReflectScene: MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation](https://arxiv.org/abs/2611.23845) |  |  | -->
 <!-- | 2026 | arXiv | SceneCast | [SceneCast: Learning Indoor Scene Synthesis from Curated Synthetic Videos with LLM Reward](https://arxiv.org/abs/2611.30345) |  |  | -->
+<!-- | 2026 | arXiv | SDesc3D | [SDesc3D: Towards Layout-Aware 3D Indoor Scene Generation from Short Descriptions](https://arxiv.org/abs/2604.01972) | [Project](https://shenhandsome.github.io/SDesc3D/) |  | -->
 
 #### Scene Graph
 
@@ -602,7 +602,7 @@
 | 2026 | arXiv | ArgsWorld | [ArgsWorld: Unifying 3DGS Scene Reconstruction, Generation and Extrapolation with Autoregressive Diffusion Transformer](https://arxiv.org/abs/2611.28792) | [Project](https://m4a1tastegood.github.io/ArgsWorld/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=M4A1TasteGood/ArgsWorld)](https://github.com/M4A1TasteGood/ArgsWorld) |
 <!-- | 2023 | arXiv | ADriver-I | [ADriver-I: A General World Model for Autonomous Driving](https://arxiv.org/abs/2311.13549) |  |  | -->
 <!-- | 2024 | arXiv | HoloDrive | [HoloDrive: Holistic 2D-3D Multi-Modal Street Scene Generation for Autonomous Driving](https://arxiv.org/abs/2412.01407) |  |  | -->
-<!-- | 2025 | arXiv | GaussVideoDreamer | [GaussVideoDreamer: 3D Scene Generation with Video Diffusion and Inconsistency-Aware Gaussian Splatting](https://arxiv.org/abs/2504.10001) |  |  | -->
+<!-- | 2025 | arXiv | GaussVideoDreamer | [GaussVideoDreamer: 3D Scene Generation with Video Diffusion and Inconsistency-Aware Gaussian Splatting](https://arxiv.org/abs/2504.10001) | [Project](https://pku-netvideo.github.io/GaussVideoDreamer/) |  | -->
 
 ## Datasets
 
@@ -696,8 +696,8 @@
 | 2026 | CVPR | Catalyst4D | [Catalyst4D: High-Fidelity 3D-to-4D Scene Editing via Dynamic Propagation](https://arxiv.org/abs/2603.12766) | [Project](https://junliao2025.github.io/Catalyst4D-ProjectPage/) |  |
 | 2026 | CVPR | Edit-As-Act | [Edit-As-Act: Goal-Regressive Planning for Open-Vocabulary 3D Indoor Scene Editing](https://arxiv.org/abs/2603.17583) | [Project](https://seongraenoh.github.io/edit-as-act/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=SeongRaeNoh/Edit-As-Act)](https://github.com/SeongRaeNoh/Edit-As-Act) |
 | 2026 | arXiv | SceneDesigner3D | [SceneDesigner3D: Agentic Evolutionary Search for Principled Rearrangement of 3D Indoor Scenes](https://arxiv.org/abs/2611.34783) | [Project](https://cy94.github.io/scenedesigner3d/) |  |
+| 2026 | TVCG | SPHERE | [SPHERE: Adaptive VR Indoor Scene Generation via LLM-Enhanced Spatial Preference Learning and Human-in-the-Loop RL](https://arxiv.org/abs/2610.02023) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=hyeonmin11/SPHERE)](https://github.com/hyeonmin11/SPHERE) |
 <!-- | 2025 | CVPR | RoomPainter | [RoomPainter: View-Integrated Diffusion for Consistent Indoor Scene Texturing](https://arxiv.org/abs/2412.16778) |  |  | -->
-<!-- | 2026 | arXiv | SPHERE | [SPHERE: Adaptive VR Indoor Scene Generation via LLM-Enhanced Spatial Preference Learning and Human-in-the-Loop RL](https://arxiv.org/abs/2610.02023) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=hyeonmin11/SPHERE)](https://github.com/hyeonmin11/SPHERE) | -->
 
 #### Human-Scene Interaction
 
@@ -795,7 +795,7 @@
 | 2025 | arXiv | GenieDrive | [GenieDrive: Towards Physics-Aware Driving World Model with 4D Occupancy Guided Video Generation](https://arxiv.org/abs/2512.12751) | [Project](https://huster-yzy.github.io/geniedrive_project_page/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Huster-YZY/GenieDrive)](https://github.com/Huster-YZY/GenieDrive) |
 | 2026 | arXiv | VectorWorld | [VectorWorld: Efficient Streaming World Model via Diffusion Flow on Vector Graphs](https://arxiv.org/abs/2603.17652) | [![link](https://img.shields.io/badge/Website-9cf)](https://jiangchaokang.github.io/VectorWorld/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=jiangchaokang/VectorWorld)](https://github.com/jiangchaokang/VectorWorld) |
 | 2026 | arXiv | OccSim | [OccSim: Multi-kilometer Simulation with Long-horizon Occupancy World Models](https://arxiv.org/abs/2603.28887) | [Project](http://leaf.utias.utoronto.ca/publication/liu-2026-occsim/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Orbis36/OccSim)](https://github.com/Orbis36/OccSim) |
-<!-- | 2025 | arXiv | DWM-SDG | [Rethinking Driving World Model as Synthetic Data Generator for Perception Tasks](https://arxiv.org/abs/2510.19195) |  |  | -->
+| 2026 | ICLR | DWM-SDG | [Rethinking Driving World Model as Synthetic Data Generator for Perception Tasks](https://arxiv.org/abs/2510.19195) | [Project](https://wm-research.github.io/Dream4Drive/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=wm-research/Dream4Drive)](https://github.com/wm-research/Dream4Drive) |
 
 ## Contributing
 
