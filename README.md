@@ -88,7 +88,7 @@
 | 2009 | TOG |  | [Interactive design of urban spaces using geometrical and behavioral modeling](https://doi.org/10.1145/1618452.1618457) | [Video](https://youtu.be/iR-UObGJ2Gs) |  |
 | 2010 | CGF |  | [Procedural Generation of Roads](https://doi.org/10.1111/j.1467-8659.2009.01612.x) |  |  |
 | 2011 | CGF |  | [Interactive Modeling of City Layouts using Layers of Procedural Content](https://doi.org/10.1111/j.1467-8659.2011.01865.x) |  |  |
-| 2011 | SI3D |  | [Urban Ecosystem Design](https://doi.org/10.1145/1944745.1944773) |  |  |
+| 2011 | I3D |  | [Urban Ecosystem Design](https://doi.org/10.1145/1944745.1944773) |  |  |
 | 2011 | TOG |  | [Metropolis procedural modeling](https://doi.org/10.1145/1944846.1944851) | [Project](https://vladlen.info/publications/metropolis-procedural-modeling/) |  |
 | 2012 | CGF |  | [Procedural Generation of Parcels in Urban Modeling](https://doi.org/10.1111/j.1467-8659.2012.03047.x) |  |  |
 | 2012 | TOG |  | [Inverse design of urban procedural models](https://doi.org/10.1145/2366145.2366187) | [Project](http://www.ignaciogarciadorado.com/p/2012_SIGA/2012_SIGA.html) |  |
@@ -133,6 +133,7 @@
 | 2026 | ICML | LabBuilder | [LabBuilder: Protocol-Grounded 3D Layout Generation for Interactable and Safe Laboratory](https://arxiv.org/abs/2605.02288) | [Project](https://che-0212.github.io/LabBuilder-site/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=che-0212/LabBuilder)](https://github.com/che-0212/LabBuilder) |
 | 2021 | arXiv | LUMINOUS | [LUMINOUS: Indoor Scene Generation for Embodied AI Challenges](https://arxiv.org/abs/2111.05527) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=amazon-science/indoor-scene-generation-eai)](https://github.com/amazon-science/indoor-scene-generation-eai) |
 | 2026 | arXiv | Function2Scene | [Function2Scene: 3D Indoor Scene Layout from Functional Specifications](https://arxiv.org/abs/2605.30819) | [Project](https://function2scene.github.io/) |  |
+<!-- | 2026 | arXiv | SoftPAT3D | [SoftPAT3D: Physics-Augmented Text-to-3D Scene Generation with Deformables](https://arxiv.org/abs/2611.11087) |  |  | -->
 
 #### LLM-based Generation
 
@@ -204,6 +205,10 @@
 | 2026 | arXiv | 4DSynth | [4DSynth: Controllable Procedural World Synthesis for Dynamic Embodied Simulation](https://arxiv.org/abs/2608.26947) | [Project](https://qzephyr.github.io/4DSynth/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=QZepHyr/4DSynth)](https://github.com/QZepHyr/4DSynth) |
 | 2026 | arXiv | Text2Villa | [Text2Villa: Hierarchical Generation of 3D Indoor Environments with Physics-Aware Analysis-by-Synthesis](https://arxiv.org/abs/2607.17145) | [Project](https://xdlbw.github.io/Text2Villa/) |  |
 | 2026 | IROS | HomeWorld | [HomeWorld: A Unified Floorplan-to-Furnished Framework for Generating Controllable, Densely Interactive Whole-Home Scenes](https://arxiv.org/abs/2606.06390) | [Project](https://kairos-homeworld.github.io/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Kairos-HomeWorld/HomeWorld)](https://github.com/Kairos-HomeWorld/HomeWorld) |
+| 2026 | 3DV | HSM | [HSM: Hierarchical Scene Motifs for Multi-Scale Indoor Scene Generation](https://arxiv.org/abs/2503.16848) | [Project](https://3dlg-hcvc.github.io/hsm/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=3dlg-hcvc/hsm)](https://github.com/3dlg-hcvc/hsm) |
+| 2026 | arXiv | Scene-Designer | [Scene-Designer: Learning Design Intelligence for Agentic 3D Scene Generation](https://arxiv.org/abs/2610.23121) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=ZJU-OmniAI/Scene-Designer)](https://github.com/ZJU-OmniAI/Scene-Designer) |
+| 2026 | arXiv | InfiniDream | [InfiniDream: Open-Ended Photorealistic 3D Worlds Through Procedural Generation](https://arxiv.org/abs/2610.26853) | [Project](https://yichuanh.github.io/infinidream-page/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=yichuanH/InfiniDream)](https://github.com/yichuanH/InfiniDream) |
+| 2026 | arXiv | PreferenceScene | [PreferenceScene: Personalized Indoor Scene Synthesis from Feedback](https://arxiv.org/abs/2611.32099) | [Project](https://seongraenoh.github.io/preferencescene/) |  |
 <!-- | 2024 | arXiv |  | [Open-Universe Indoor Scene Generation using LLM Program Synthesis and Uncurated Object Databases](https://arxiv.org/abs/2403.09675) |  |  | -->
 <!-- | 2024 | arXiv | LLplace | [LLplace: The 3D Indoor Scene Layout Generation and Editing via Large Language Model](https://arxiv.org/abs/2406.03866) |  |  | -->
 <!-- | 2024 | arXiv | GraphCanvas3D | [Graph Canvas for Controllable 3D Scene Generation](https://arxiv.org/abs/2412.00091) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=ILGLJ/Graph-Canvas)](https://github.com/ILGLJ/Graph-Canvas) | -->
@@ -219,6 +224,7 @@
 <!-- | 2026 | arXiv | HDSL | [HDSL: A Hierarchical Domain-Specific Language for Structured 3D Indoor Scene Generation and Localized Editing with LLM Agents](https://arxiv.org/abs/2606.09738) |  |  | -->
 <!-- | 2026 | arXiv | FuncRoom-Agent | [FuncRoom-Agent: Sequential Feed-Forward 3D Functional Indoor Scene Generation](https://arxiv.org/abs/2608.29519) |  |  | -->
 <!-- | 2026 | arXiv | EnvDreamer | [EnvDreamer: Large-Scale Multimodal-to-Environment Generation for Embodied AI](https://arxiv.org/abs/2610.04301) |  |  | -->
+<!-- | 2026 | arXiv | ThinkBLOX | [ThinkBLOX: 3D Indoor Scene Generation with Progressive Reasoning](https://arxiv.org/abs/2607.13539) |  |  | -->
 
 ### Neural-3D Generation
 
@@ -257,6 +263,10 @@
 <!-- | 2024 | MM | RelScene | [RelScene: A Benchmark and baseline for Spatial Relations in text-driven 3D Scene Generation](https://openreview.net/forum?id=GIw7pmMPPX) |  |  | -->
 <!-- | 2026 | arXiv | SDesc3D | [SDesc3D: Towards Layout-Aware 3D Indoor Scene Generation from Short Descriptions](https://arxiv.org/abs/2604.01972) |  |  | -->
 <!-- | 2026 | arXiv | VoxScene | [VoxScene: Anchor-Conditioned Voxel Diffusion for Indoor Scene Arrangement](https://arxiv.org/abs/2605.17102) |  |  | -->
+<!-- | 2026 | arXiv | 3D-ARD+ | [Autoregressive Diffusion for Compositional Text-to-Scene Generation](https://arxiv.org/abs/2604.16552) |  |  | -->
+<!-- | 2026 | arXiv | Align3D | [Align3D: Image-Structure Co-Aligned 3D Scene Generation with Observability-Aware Fidelity-Preserving Guidance](https://arxiv.org/abs/2611.08861) |  |  | -->
+<!-- | 2026 | arXiv | ReflectScene | [ReflectScene: MLLM-Guided Closed-Loop Diffusion for 3D Indoor Scene Generation](https://arxiv.org/abs/2611.23845) |  |  | -->
+<!-- | 2026 | arXiv | SceneCast | [SceneCast: Learning Indoor Scene Synthesis from Curated Synthetic Videos with LLM Reward](https://arxiv.org/abs/2611.30345) |  |  | -->
 
 #### Scene Graph
 
@@ -319,6 +329,7 @@
 | 2023 | arXiv | CompoNeRF | [CompoNeRF: Text-guided Multi-object Compositional NeRF with Editable 3D Scene Layout](https://arxiv.org/abs/2303.13843) | [Project](https://vlislab22.github.io/componerf/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=hbai98/Componerf)](https://github.com/hbai98/Componerf) |
 | 2026 | TPAMI | Urban Architect | [Urban Architect: Steerable 3D Urban Scene Generation with Layout Prior](https://arxiv.org/abs/2404.06780) | [Project](https://urbanarchitect.github.io) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=UrbanArchitect/UrbanArchitect)](https://github.com/UrbanArchitect/UrbanArchitect) |
 | 2025 | arXiv | Layout2Scene | [Layout2Scene: 3D Semantic Layout Guided Scene Generation via Geometry and Appearance Diffusion Priors](https://arxiv.org/abs/2501.02519) | [Project](https://minglin-chen.github.io/Layout2Scene/index.html) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Minglin-Chen/Layout2Scene)](https://github.com/Minglin-Chen/Layout2Scene) |
+| 2026 | arXiv | RoomTokens | [RoomTokens: Masked Diffusion over Structured Tokens for Indoor Scene Synthesis](https://arxiv.org/abs/2611.30219) | [Project](https://3dlg-hcvc.github.io/RoomToken/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=3dlg-hcvc/RoomToken)](https://github.com/3dlg-hcvc/RoomToken) |
 
 #### Implicit Layout
 
@@ -359,8 +370,12 @@
 | 2026 | arXiv | ABot-Earth-0.5 | [ABot-Earth-0.5: Generative 3D Earth Model](https://huggingface.co/papers/2606.09967) | [Project](https://abot-earth.amap.com/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=amap-cvlab/ABot-Earth-0.5)](https://github.com/amap-cvlab/ABot-Earth-0.5) |
 | 2026 | NeurIPS | 3DRAE | [Any 3D Scene is Worth 1K Tokens: 3D-Grounded Representation for Scene Generation at Scale](https://arxiv.org/abs/2604.11331) | [Project](https://wswdx.github.io/3DRAE/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=WU-CVGL/3DRAE)](https://github.com/WU-CVGL/3DRAE) |
 | 2026 | arXiv | OneWorld | [OneWorld: Taming Scene Generation with 3D Unified Representation Autoencoder](https://arxiv.org/abs/2603.16099) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=SensenGao/OneWorld)](https://github.com/SensenGao/OneWorld) |
+| 2026 | arXiv | TriFold | [TriFold: Folding irregular 3D Gaussians into structured latents for 3D Scene Generation](https://arxiv.org/abs/2610.23050) | [Project](https://fantasy-amap.github.io/TriFold/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Fantasy-AMAP/TriFold)](https://github.com/Fantasy-AMAP/TriFold) |
+| 2026 | arXiv | VoxLution | [VoxLution: Evolving Voxels for High-Fidelity 3D Scene Generation](https://arxiv.org/abs/2610.41501) | [Project](https://daoyig.github.io/VoxLution/) |  |
 <!-- | 2025 | arXiv | TRELLISWorld | [TRELLISWorld: Training-Free World Generation from Object Generators](https://arxiv.org/abs/2510.23880) |  |  | -->
 <!-- | 2026 | arXiv | GS-Voxel | [GS-Voxel: Fitting-Free Structured Latents for Large-Scale 3DGS Generation](https://arxiv.org/abs/2608.17988) |  |  | -->
+<!-- | 2026 | arXiv | Bri3D | [Bri3D: Bridging the Object-Scene Gap in Single-Image 3D Generation via Scene-Anchor](https://arxiv.org/abs/2611.07961) |  |  | -->
+<!-- | 2026 | arXiv | World-delta | [World-delta: Continually Integrating Observations for Incremental 3D Scene Generation](https://arxiv.org/abs/2611.25802) |  |  | -->
 
 ### Image-based Generation
 
@@ -416,6 +431,7 @@
 | 2026 | arXiv | RoamScene3D | [RoamScene3D: Immersive Text-to-3D Scene Generation via Adaptive Object-aware Roaming](https://arxiv.org/abs/2601.19433) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=JS-CHU/RoamScene3D)](https://github.com/JS-CHU/RoamScene3D) |
 | 2026 | arXiv | WorldComposer | [From Seeing to Simulating: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation](https://arxiv.org/abs/2604.15805) | [Project](https://stubborn111.github.io/WorldComposer/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=jaber628/WorldComposer)](https://github.com/jaber628/WorldComposer) |
 | 2026 | arXiv | PixWorld | [PixWorld: Unifying 3D Scene Generation and Reconstruction in Pixel Space](https://arxiv.org/abs/2607.05373) | [Project](https://sensengao.github.io/PixWorld/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=SensenGao/PixWorld)](https://github.com/jSensenGao/PixWorld) |
+| 2026 | arXiv | Edit4D | [Edit4D: Editable 4D Scene Generation with Textual Control](https://arxiv.org/abs/2610.21668) | [Project](https://chanwo0kim.github.io/Edit4D/) |  |
 <!-- | 2023 | arXiv | LDM3D | [LDM3D: Latent Diffusion Model for 3D](https://arxiv.org/abs/2305.10853) |  |  | -->
 
 #### Iterative Generation
@@ -491,6 +507,9 @@
 | 2024 | arXiv | VividDream | [VividDream: Generating 3D Scene with Ambient Dynamics](https://arxiv.org/abs/2405.20334) | [Project](https://vivid-dream-4d.github.io/) |  |
 | 2024 | arXiv | PaintScene4D | [PaintScene4D: Consistent 4D Scene Generation from Text Prompts](https://arxiv.org/abs/2412.04471) | [Project](https://paintscene4d.github.io/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=paintscene4d/paintscene4d.github.io)](https://github.com/paintscene4d/paintscene4d.github.io) |
 | 2026 | arXiv | ABot-3DWorld 0 | [ABot-3DWorld 0: A Universal World Model to Explore Any 3D Space](https://arxiv.org/abs/2607.11673) | [Project](https://abot-world.amap.com/plaza) |  |
+| 2026 | arXiv | L3G-World | [L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](https://arxiv.org/abs/2610.40614) | [Project](https://cvlab-kaist.github.io/L3G-World/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=cvlab-kaist/L3G-World)](https://github.com/cvlab-kaist/L3G-World) |
+| 2026 | arXiv | GSExplorer | [GSExplorer: Interactive World Generation with a Persistent 3DGS World State](https://arxiv.org/abs/2611.01543) | [Project](https://3dagentworld.github.io/GSExplorer/) |  |
+| 2026 | arXiv | WorldBridge | [WorldBridge: Bridging Scattered Views for Coherent 3D World Generation](https://arxiv.org/abs/2611.34079) | [Project](https://davidyan2001.github.io/WorldBridge/) |  |
 <!-- | 2026 | arXiv | OrbitForge | [OrbitForge: Text-to-3D Scene Generation via Reconstruction-Anchored Video Synthesis](https://arxiv.org/abs/2606.24799) |  |  | -->
 
 #### One-stage Generation
@@ -580,6 +599,7 @@
 | 2025 | arXiv | EvoWorld | [EvoWorld: Evolving Panoramic World Generation with Explicit 3D Memory](https://arxiv.org/abs/2510.01183) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=JiahaoPlus/EvoWorld)](https://github.com/JiahaoPlus/EvoWorld) |
 | 2025 | arXiv | MagicWorld | [MagicWorld: Interactive Geometry-driven Video World Exploration](https://arxiv.org/abs/2511.18886) | [Project](https://vivocameraresearch.github.io/magicworld/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=vivoCameraResearch/magicworld)](https://github.com/vivoCameraResearch/magicworld) |
 | 2025 | arXiv | HY-World 1.5 | [HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency](https://github.com/Tencent-Hunyuan/HY-WorldPlay) | [Project](https://3d-models.hunyuan.tencent.com/world/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=Tencent-Hunyuan/HY-WorldPlay)](https://github.com/Tencent-Hunyuan/HY-WorldPlay) |
+| 2026 | arXiv | ArgsWorld | [ArgsWorld: Unifying 3DGS Scene Reconstruction, Generation and Extrapolation with Autoregressive Diffusion Transformer](https://arxiv.org/abs/2611.28792) | [Project](https://m4a1tastegood.github.io/ArgsWorld/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=M4A1TasteGood/ArgsWorld)](https://github.com/M4A1TasteGood/ArgsWorld) |
 <!-- | 2023 | arXiv | ADriver-I | [ADriver-I: A General World Model for Autonomous Driving](https://arxiv.org/abs/2311.13549) |  |  | -->
 <!-- | 2024 | arXiv | HoloDrive | [HoloDrive: Holistic 2D-3D Multi-Modal Street Scene Generation for Autonomous Driving](https://arxiv.org/abs/2412.01407) |  |  | -->
 <!-- | 2025 | arXiv | GaussVideoDreamer | [GaussVideoDreamer: 3D Scene Generation with Video Diffusion and Inconsistency-Aware Gaussian Splatting](https://arxiv.org/abs/2504.10001) |  |  | -->
@@ -675,6 +695,7 @@
 | 2025 | NeurIPS | Styl3R | [Styl3R: Instant 3D Stylized Reconstruction for Arbitrary Scenes and Styles](https://arxiv.org/abs/2505.21060) | [Project](https://nickisdope.github.io/Styl3R/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=WU-CVGL/Styl3R)](https://github.com/WU-CVGL/Styl3R) |
 | 2026 | CVPR | Catalyst4D | [Catalyst4D: High-Fidelity 3D-to-4D Scene Editing via Dynamic Propagation](https://arxiv.org/abs/2603.12766) | [Project](https://junliao2025.github.io/Catalyst4D-ProjectPage/) |  |
 | 2026 | CVPR | Edit-As-Act | [Edit-As-Act: Goal-Regressive Planning for Open-Vocabulary 3D Indoor Scene Editing](https://arxiv.org/abs/2603.17583) | [Project](https://seongraenoh.github.io/edit-as-act/) | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=SeongRaeNoh/Edit-As-Act)](https://github.com/SeongRaeNoh/Edit-As-Act) |
+| 2026 | arXiv | SceneDesigner3D | [SceneDesigner3D: Agentic Evolutionary Search for Principled Rearrangement of 3D Indoor Scenes](https://arxiv.org/abs/2611.34783) | [Project](https://cy94.github.io/scenedesigner3d/) |  |
 <!-- | 2025 | CVPR | RoomPainter | [RoomPainter: View-Integrated Diffusion for Consistent Indoor Scene Texturing](https://arxiv.org/abs/2412.16778) |  |  | -->
 <!-- | 2026 | arXiv | SPHERE | [SPHERE: Adaptive VR Indoor Scene Generation via LLM-Enhanced Spatial Preference Learning and Human-in-the-Loop RL](https://arxiv.org/abs/2610.02023) |  | [![GitHub](https://api.infinitescript.com/badgen/github?color=101411&repo=hyeonmin11/SPHERE)](https://github.com/hyeonmin11/SPHERE) | -->
 
@@ -744,6 +765,7 @@
 | 2026 | arXiv | Awomo-SimDataEngine | [Awomo-SimDataEngine: Agentic Simulation-Ready World Generation](https://arxiv.org/abs/2610.02274) | [Project](https://awomo-westlakedi.github.io/Awomo-SimDataEngine/) |  |
 <!-- | 2024 | ICML | VLP | [Using Left and Right Brains Together: Towards Vision and Language Planning](https://arxiv.org/abs/2402.10534) |  |  | -->
 <!-- | 2026 | arXiv | EmbodiedSmith | [EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation](https://arxiv.org/abs/2610.07969) |  |  | -->
+<!-- | 2026 | arXiv | EmbodiedStudio | [EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation](https://arxiv.org/abs/2611.32534) |  |  | -->
 
 #### Autonomous Driving
 
