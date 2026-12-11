@@ -622,6 +622,7 @@
 | 2021 | Indoor | Real | HM3D | [Habitat-Matterport 3D Dataset (HM3D): 1000 Large-scale 3D Environments for Embodied AI](https://arxiv.org/abs/2109.08238) | [Project](https://aihabitat.org/datasets/hm3d/) |
 | 2023 | Indoor | Real | ScanNet++ | [ScanNet++: A high-fidelity dataset of 3D indoor scenes](https://arxiv.org/abs/2308.11417) | [Project](https://kaldir.vc.in.tum.de/scannetpp/) |
 | 2023 | Indoor, Nature, Urban | Real | DL3DV-10K | [DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision](https://arxiv.org/abs/2312.16256) | [Project](https://dl3dv-10k.github.io/DL3DV-10K/) |
+| 2026 | Indoor | Real | [RIFT](https://huggingface.co/datasets/JunhaoWu7/RIFT) | [RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?](https://arxiv.org/abs/2611.41314) | [Project](https://rift-team.github.io/) |
 | 2012 | Indoor | Synthetic | SceneSynth | [Example-based synthesis of 3D object arrangements](https://doi.org/10.1145/2366145.2366154) | [Project](https://graphics.stanford.edu/projects/scenesynth/) |
 | 2017 | Indoor | Synthetic | SUNCG | [Semantic Scene Completion from a Single Depth Image](https://arxiv.org/abs/1611.08974) | [Project](https://sscnet.cs.princeton.edu/) |
 | 2020 | Indoor | Synthetic | Structured3D | [Structured3D: A Large Photo-realistic Dataset for Structured 3D Modeling](https://arxiv.org/abs/1908.00222) | [Project](https://structured3d-dataset.org/) |
